@@ -1,5 +1,7 @@
 # NDB — New Digital Bitcoin
 
+**Official project website:** [NDB — New Digital Bitcoin · RomaskevicH](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/ndb/)
+
 <p align="center">
   <img src="assets/ndb-hero-20261029.jpg" alt="NDB digital emblem" width="420">
 </p>
